@@ -5,8 +5,7 @@ AI Agent for ABSA is a full-featured AI agent that detects product or service fe
 ## 🌐 Links
 
 - **Live Demo:** [HuggingFace Spaces](https://huggingface.co/spaces/hanifekaptan/ai-agent-for-aspect-based-sentiment-analysis)
-- **Documentation**: [GitHub Pages](https://hanifekaptan.github.io/ai-agent-for-aspect-based-sentiment-analysis/)
-- **GitHub Repository:** [hanifekaptan/ai-agent-for-aspect-based-sentiment-analysis](https://github.com/hanifekaptan/ai-agent-for-aspect-based-sentiment-analysis)
+
 
 ## ✨ Features
 
@@ -232,14 +231,10 @@ Performs analysis on text or a CSV file.
     }
     ```
 
-## 📄 License
+## License
 
 This project is licensed under the Apache License 2.0. See the `LICENSE` file for details.
 
-## 📧 Contact
-
-Hanife Kaptan - hanifekaptan.dev@gmail.com
-
-Project Link: [https://github.com/hanifekaptan/ai-agent-for-aspect-based-sentiment-analysis](https://github.com/hanifekaptan/ai-agent-for-aspect-based-sentiment-analysis)
-
-⭐ Don't forget to star this repository if you find it useful!
+## Contact
+A. Preetham Naik
+prrethamnaik.amgoth14@gmail.com
