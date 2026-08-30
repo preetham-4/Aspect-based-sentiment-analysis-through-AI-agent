@@ -233,6 +233,9 @@ Performs analysis on text or a CSV file.
 
 ## License
 
+## Project By
+A. Preetham Naik | ME23B011 | Indian Institute of Technology Madras
+
 This project is licensed under the Apache License 2.0. See the `LICENSE` file for details.
 
 ## Contact
